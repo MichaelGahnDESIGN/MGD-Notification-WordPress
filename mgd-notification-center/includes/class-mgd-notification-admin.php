@@ -55,8 +55,7 @@ final class MGD_Notification_Admin {
         $counts = array_count_values( array_column( $rows, 'status' ) );
         $icon = MGD_Notification_Plugin::settings()['icon'];
         ?>
-        <div class="wrap mgd-notification-admin">
-        <header class="mgd-notification-admin__hero"><div class="mgd-notification-admin__hero-icon"><?php echo MGD_Notification_Icons::svg( $icon, 'mgd-notification-admin__hero-svg' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div><div class="mgd-notification-admin__hero-text"><p class="mgd-notification-admin__kicker">MGD · NOTIFICATION CENTER</p><h1><?php esc_html_e( 'Meldungen', 'mgd-notification-center' ); ?></h1><p>Öffentliche Hinweise für alle Besucher und persönliche Nachrichten für einzelne Konten.</p></div><a class="button mgd-notification-admin__hero-button" href="<?php echo esc_url( admin_url( 'admin.php?page=mgd-notification-center&tab=settings' ) ); ?>">Einstellungen</a></header><hr class="wp-header-end">
+        <div class="mgd-notification-admin"><hr class="wp-header-end">
         <?php if ( ! empty( $_GET['created'] ) || ! empty( $_GET['updated'] ) ) : ?><div class="notice notice-success is-dismissible"><p><?php esc_html_e( 'Meldung gespeichert.', 'mgd-notification-center' ); ?></p></div><?php endif; ?>
         <section class="mgd-notification-admin__stats" aria-label="Meldungsübersicht"><?php foreach ( self::STATUSES as $key => $label ) : ?><div class="mgd-notification-admin__stat mgd-notification-admin__stat--<?php echo esc_attr( $key ); ?>"><span><?php echo esc_html( $label ); ?></span><strong><?php echo (int) ( $counts[ $key ] ?? 0 ); ?></strong></div><?php endforeach; ?></section>
         <div class="mgd-notification-admin__grid">
@@ -95,8 +94,7 @@ final class MGD_Notification_Admin {
     public function settings_page(): void {
         if ( ! current_user_can( 'manage_options' ) ) { wp_die( esc_html__( 'Nicht berechtigt.', 'mgd-notification-center' ) ); }
         $settings = MGD_Notification_Plugin::settings();
-        ?><div class="wrap mgd-notification-admin">
-        <header class="mgd-notification-admin__hero"><div class="mgd-notification-admin__hero-icon" data-mgd-icon-preview><?php echo MGD_Notification_Icons::svg( $settings['icon'], 'mgd-notification-admin__hero-svg' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?></div><div class="mgd-notification-admin__hero-text"><p class="mgd-notification-admin__kicker">MGD · NOTIFICATION CENTER</p><h1><?php esc_html_e( 'Einstellungen', 'mgd-notification-center' ); ?></h1><p>Wo die Glocke sitzt, wie viele Meldungen sie zeigt und wie sie aussieht.</p></div><a class="button mgd-notification-admin__hero-button" href="<?php echo esc_url( admin_url( 'admin.php?page=mgd-notification-center' ) ); ?>">Meldungen</a></header><hr class="wp-header-end">
+        ?><div class="mgd-notification-admin"><hr class="wp-header-end">
         <?php if ( ! empty( $_GET['updated'] ) ) : ?><div class="notice notice-success is-dismissible"><p><?php esc_html_e( 'Einstellungen gespeichert.', 'mgd-notification-center' ); ?></p></div><?php endif; ?>
         <form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>"><?php wp_nonce_field( 'mgd_notification_save' ); ?><input type="hidden" name="action" value="mgd_notification_save"><input type="hidden" name="settings" value="1">
         <div class="mgd-notification-admin__grid mgd-notification-admin__grid--even">
@@ -111,13 +109,7 @@ final class MGD_Notification_Admin {
         <section class="mgd-notification-admin__card"><div class="mgd-notification-admin__card-head"><h2>Icon der Glocke</h2><span class="mgd-notification-admin__muted">Im Plugin eingebettet, nichts wird von außen geladen</span></div>
             <fieldset class="mgd-notification-admin__icons"><legend class="screen-reader-text">Icon der Glocke</legend><?php foreach ( MGD_Notification_Icons::choices() as $icon => $label ) : ?><label class="mgd-notification-admin__icon"><input type="radio" name="icon" value="<?php echo esc_attr( $icon ); ?>" <?php checked( $settings['icon'], $icon ); ?>><span><?php echo MGD_Notification_Icons::svg( $icon, 'mgd-notification-admin__icon-svg' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?><?php echo esc_html( $label ); ?></span></label><?php endforeach; ?></fieldset>
         </section>
-        <?php submit_button( __( 'Einstellungen speichern', 'mgd-notification-center' ), 'primary large' ); ?></form>
-        <script>
-        // Vorschau oben tauscht mit dem gewählten Icon
-        document.querySelectorAll('.mgd-notification-admin__icon input').forEach(function (input) {
-            input.addEventListener('change', function () { var svg = input.parentNode.querySelector('svg'), box = document.querySelector('[data-mgd-icon-preview]'); if (svg && box) { var copy = svg.cloneNode(true); copy.setAttribute('class', 'mgd-notification-admin__hero-svg'); box.replaceChildren(copy); } });
-        });
-        </script></div><?php
+        <?php submit_button( __( 'Einstellungen speichern', 'mgd-notification-center' ), 'primary large' ); ?></form></div><?php
     }
 
     public function save(): void {

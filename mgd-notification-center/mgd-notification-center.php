@@ -3,7 +3,7 @@
  * Plugin Name: MGD Notification Center
  * Plugin URI: https://theme.michael-gahn.de/plugins/plugin-notification-wordpress
  * Description: Öffentliche und persönliche Benachrichtigungen ohne externe Dienste.
- * Version: 2.5.1
+ * Version: 2.5.2
  * Requires at least: 6.5
  * Requires PHP: 8.1
  * Author: Michael Gahn DESIGN
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MGD_NOTIFICATION_VERSION', '2.5.1' );
+define( 'MGD_NOTIFICATION_VERSION', '2.5.2' );
 define( 'MGD_NOTIFICATION_FILE', __FILE__ );
 define( 'MGD_NOTIFICATION_DIR', plugin_dir_path( __FILE__ ) );
 define( 'MGD_NOTIFICATION_URL', plugin_dir_url( __FILE__ ) );
@@ -52,7 +52,7 @@ MGD_Notification_Plugin::$updater = $mgd_nc_updater;
 \Mgd\NotificationCenter\Kit\Platform\WordPress\Setup::tools( __FILE__, 'mgd-notification-center-wordpress', 'wordpress', MGD_NOTIFICATION_VERSION, 'MGD Notification Center', $mgd_nc_updater, array(
     'slug'     => 'plugin-notification-wordpress',
     'repo'     => 'MGD-Notification-WordPress',
-    'settings' => array( 'page' => 'mgd-notification-center', 'title' => 'Notification Center', 'cap' => 'manage_options', 'render' => static function (): void { ( new MGD_Notification_Admin( new MGD_Notification_Repository() ) )->page(); } ),
+    'settings' => array( 'page' => 'mgd-notification-center', 'title' => 'Notification Center', 'cap' => 'manage_options', 'frame' => true, 'intro' => 'Hier stellst du das Notification Center ein.', 'render' => static function (): void { ( new MGD_Notification_Admin( new MGD_Notification_Repository() ) )->page(); } ),
     'license'  => false,
 ) );
 // Reste vom alten Updater wegräumen, 1x pro Version
