@@ -4,7 +4,7 @@ Alle Änderungen am MGD Notification Center für WordPress, neueste zuerst.
 
 ## [2.5.2] - 2026-12-03
 
-- Einstellungsseite mit dem einheitlichen MGD-Seitenkopf und Hell/Dunkel (Baukasten 1.22.1).
+- Einstellungsseite mit dem einheitlichen MGD-Seitenkopf und Hell/Dunkel (Baukasten 1.22.2).
 - Farben nur noch Schwarz, Weiß und Rot.
 
 ## [2.5.1] - 2026-12-03

@@ -55,7 +55,7 @@ final class MGD_Notification_Admin {
         $counts = array_count_values( array_column( $rows, 'status' ) );
         $icon = MGD_Notification_Plugin::settings()['icon'];
         ?>
-        <div class="mgd-notification-admin"><hr class="wp-header-end">
+        <div class="mgd-notification-admin">
         <?php if ( ! empty( $_GET['created'] ) || ! empty( $_GET['updated'] ) ) : ?><div class="notice notice-success is-dismissible"><p><?php esc_html_e( 'Meldung gespeichert.', 'mgd-notification-center' ); ?></p></div><?php endif; ?>
         <section class="mgd-notification-admin__stats" aria-label="Meldungsübersicht"><?php foreach ( self::STATUSES as $key => $label ) : ?><div class="mgd-notification-admin__stat mgd-notification-admin__stat--<?php echo esc_attr( $key ); ?>"><span><?php echo esc_html( $label ); ?></span><strong><?php echo (int) ( $counts[ $key ] ?? 0 ); ?></strong></div><?php endforeach; ?></section>
         <div class="mgd-notification-admin__grid">
@@ -94,7 +94,7 @@ final class MGD_Notification_Admin {
     public function settings_page(): void {
         if ( ! current_user_can( 'manage_options' ) ) { wp_die( esc_html__( 'Nicht berechtigt.', 'mgd-notification-center' ) ); }
         $settings = MGD_Notification_Plugin::settings();
-        ?><div class="mgd-notification-admin"><hr class="wp-header-end">
+        ?><div class="mgd-notification-admin">
         <?php if ( ! empty( $_GET['updated'] ) ) : ?><div class="notice notice-success is-dismissible"><p><?php esc_html_e( 'Einstellungen gespeichert.', 'mgd-notification-center' ); ?></p></div><?php endif; ?>
         <form method="post" action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>"><?php wp_nonce_field( 'mgd_notification_save' ); ?><input type="hidden" name="action" value="mgd_notification_save"><input type="hidden" name="settings" value="1">
         <div class="mgd-notification-admin__grid mgd-notification-admin__grid--even">
