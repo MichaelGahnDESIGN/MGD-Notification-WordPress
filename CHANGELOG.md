@@ -2,6 +2,10 @@
 
 Alle Änderungen am MGD Notification Center für WordPress, neueste zuerst.
 
+## [2.5.3] - 2026-12-04
+
+- Neuer Baukasten 1.22.5.
+
 ## [2.5.2] - 2026-12-03
 
 - Einstellungsseite mit dem einheitlichen MGD-Seitenkopf und Hell/Dunkel (Baukasten 1.22.2).

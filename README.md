@@ -33,7 +33,7 @@ MGD Notification Center bringt eine zugängliche Glocke in WordPress. Sie zeigt 
 
 ## Installation
 
-1. Lade [**MGD Notification Center 2.5.2**](https://github.com/MichaelGahnDESIGN/MGD-Notification-WordPress/releases/download/v2.5.2/mgd-notification-center-2.5.2.zip) herunter.
+1. Lade [**MGD Notification Center 2.5.3**](https://github.com/MichaelGahnDESIGN/MGD-Notification-WordPress/releases/download/v2.5.3/mgd-notification-center-2.5.3.zip) herunter.
 2. Öffne in WordPress **Plugins → Installieren → Plugin hochladen**.
 3. Wähle die ZIP-Datei, installiere sie und aktiviere das Plugin.
 4. Stelle unter **Notification Center → Einstellungen** die gewünschte Position ein.
