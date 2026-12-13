@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "product": "mgd-notification-center-wordpress",
+  "options": [
+    { "id": "placement", "type": "enum", "enum": ["floating-bottom-right", "floating-bottom-left", "floating-top-right", "floating-top-left", "menu", "footer", "none"], "default": "floating-bottom-right", "exportable": true },
+    { "id": "visible_limit", "type": "int", "default": 5, "min": 1, "max": 30, "exportable": true },
+    { "id": "icon", "type": "enum", "enum": ["bell", "bell-ring", "bell-dot", "megaphone", "inbox", "mail", "message", "info", "star", "sparkles"], "default": "bell", "exportable": true }
+  ]
+}

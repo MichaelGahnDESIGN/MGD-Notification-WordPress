@@ -35,6 +35,14 @@ final class MGD_Notification_Plugin {
         );
     }
 
+    // Konfig Import > gleiche Grenzen wie beim Speichern
+    public static function import_clean( array $values ): array {
+        $s = array_merge( self::default_settings(), $values );
+        $s['visible_limit'] = max( 1, min( self::FEED_LIMIT, (int) $s['visible_limit'] ) );
+        $s['icon'] = MGD_Notification_Icons::valid( (string) $s['icon'] );
+        return $s;
+    }
+
     public static function settings(): array {
         $settings = wp_parse_args( get_option( 'mgd_notification_settings', array() ), self::default_settings() );
         // Anzahl im Panel immer 1-30

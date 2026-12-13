@@ -21,6 +21,12 @@ MGD Notification Center bringt eine zugängliche Glocke in WordPress. Sie zeigt 
 
 > **Status:** Erste Testversion. Bitte zuerst in einer Staging- oder Testumgebung installieren.
 
+## Neu in 2.5.7
+
+- Neue Seite **MGD Tools > Konfiguration**: Platzierung, Anzahl im Panel und Glocken-Icon als Datei sichern und wieder einspielen.
+- Vor dem Einspielen siehst du, was sich ändert, und nimmst jede Änderung einzeln an. Mit einem Snapshot (gesicherter alter Stand) kommst du zurück.
+- Deine Meldungen selbst sind nicht in der Datei.
+
 ## Neu in 2.5.6
 
 - Ist der Lizenzserver nicht erreichbar, bleibt Pro jetzt 7 Tage an. Danach läuft das Plugin mit den Free-Funktionen weiter.

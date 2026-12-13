@@ -2,6 +2,12 @@
 
 Alle Änderungen am MGD Notification Center für WordPress, neueste zuerst.
 
+## [2.5.7] - 2026-12-13
+
+- Neu: Unter MGD Tools gibt es jetzt die Seite "Konfiguration". Du kannst Platzierung, Anzahl im Panel und das Glocken-Icon als Datei sichern und wieder einspielen. Vorher siehst du, was sich ändert. Der alte Stand wird als Snapshot gesichert (die letzten 10).
+- Deine Meldungen selbst sind nicht in der Datei. Lizenzschlüssel und Zugangsdaten sind nie drin.
+- Neuer Baukasten 1.26.0.
+
 ## [2.5.6] - 2026-12-13
 
 - Neuer Baukasten 1.25.0: Wenn der Lizenzserver mal nicht erreichbar ist, bleibt Pro jetzt 7 Tage lang an (vorher 2 Tage). Danach läuft das Plugin mit den Free-Funktionen weiter.

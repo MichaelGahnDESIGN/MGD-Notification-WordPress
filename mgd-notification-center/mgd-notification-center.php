@@ -3,7 +3,7 @@
  * Plugin Name: MGD Notification Center
  * Plugin URI: https://theme.michael-gahn.de/plugins/plugin-notification-wordpress
  * Description: Öffentliche und persönliche Benachrichtigungen ohne externe Dienste.
- * Version: 2.5.6
+ * Version: 2.5.7
  * Requires at least: 6.5
  * Requires PHP: 8.1
  * Author: Michael Gahn DESIGN
@@ -16,7 +16,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'MGD_NOTIFICATION_VERSION', '2.5.6' );
+define( 'MGD_NOTIFICATION_VERSION', '2.5.7' );
 define( 'MGD_NOTIFICATION_FILE', __FILE__ );
 define( 'MGD_NOTIFICATION_DIR', plugin_dir_path( __FILE__ ) );
 define( 'MGD_NOTIFICATION_URL', plugin_dir_url( __FILE__ ) );
@@ -57,3 +57,7 @@ MGD_Notification_Plugin::$updater = $mgd_nc_updater;
 ) );
 // Reste vom alten Updater wegräumen, 1x pro Version
 \Mgd\NotificationCenter\Kit\Platform\WordPress\Setup::cleanupLegacy( MGD_NOTIFICATION_PRODUCT, MGD_NOTIFICATION_VERSION, array( 'mgd_admin_release_*' ) );
+
+// Konfig sichern (Export/Import/Snapshots) unter MGD Tools - Katalog > config/optionen.json
+\Mgd\NotificationCenter\Kit\Platform\WordPress\Setup::config( MGD_NOTIFICATION_PRODUCT, 'MGD Notification Center', 'wordpress', MGD_NOTIFICATION_VERSION, MGD_NOTIFICATION_DIR . 'config/optionen.json', 'mgd_notification_settings', null,
+    static function ( array $werte ): ?array { return MGD_Notification_Plugin::import_clean( $werte ); } );
