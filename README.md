@@ -21,6 +21,11 @@ MGD Notification Center bringt eine zugängliche Glocke in WordPress. Sie zeigt 
 
 > **Status:** Erste Testversion. Bitte zuerst in einer Staging- oder Testumgebung installieren.
 
+## Neu in 2.5.6
+
+- Ist der Lizenzserver nicht erreichbar, bleibt Pro jetzt 7 Tage an. Danach läuft das Plugin mit den Free-Funktionen weiter.
+- Klarere Hinweise im Lizenzmenü.
+
 ## Neu in 2.5.5
 
 - MGD Tools hat ein neues Design: Das Menü ist in Gruppen aufgeteilt, die Lizenz-Seite ist übersichtlicher.
@@ -38,7 +43,7 @@ MGD Notification Center bringt eine zugängliche Glocke in WordPress. Sie zeigt 
 
 ## Installation
 
-1. Lade [**MGD Notification Center 2.5.5**](https://github.com/MichaelGahnDESIGN/MGD-Notification-WordPress/releases/download/v2.5.5/mgd-notification-center-2.5.5.zip) herunter.
+1. Lade [**MGD Notification Center 2.5.6**](https://github.com/MichaelGahnDESIGN/MGD-Notification-WordPress/releases/download/v2.5.6/mgd-notification-center-2.5.6.zip) herunter.
 2. Öffne in WordPress **Plugins → Installieren → Plugin hochladen**.
 3. Wähle die ZIP-Datei, installiere sie und aktiviere das Plugin.
 4. Stelle unter **Notification Center → Einstellungen** die gewünschte Position ein.
