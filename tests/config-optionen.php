@@ -57,7 +57,7 @@ $secret = ['announce_post_types' => ['GEHEIM']];
 // Export hier
 $st = new Mem();
 $st->v = array_merge($defaults, $mine, $secret);
-$r = (new ConfigService($cat, $st, null, $clean))->export('wordpress', '2.5.7');
+$r = (new ConfigService($cat, $st, null, $clean))->export('wordpress', '2.5.8');
 check($r['skipped'] === [], 'nix übersprungen');
 check($r['file']['options'] === $mine, 'genau die drei Werte im Export');
 $json = ConfigFile::toJson($r['file']);
