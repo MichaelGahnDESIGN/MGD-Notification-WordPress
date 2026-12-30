@@ -17,7 +17,7 @@
 
 ---
 
-MGD Notification Center bringt eine zugängliche Glocke in WordPress. Sie zeigt neue Inhalte, bewusst angekündigte Aktualisierungen und persönliche Meldungen für angemeldete Konten. Alle Daten bleiben auf dem eigenen WordPress-Server: Das Plugin lädt keine externen Schriften, Skripte oder Analyse-Dienste. Einzige Ausnahme: Das Plugin meldet sich höchstens einmal am Tag bei theme.michael-gahn.de an (Plugin, Version, Shopsystem, Domain, zufällige ID). Das kannst du unter Notification Center › Info und Updates abschalten.
+MGD Notification Center bringt eine zugängliche Glocke in WordPress. Sie zeigt neue Inhalte, bewusst angekündigte Aktualisierungen und persönliche Meldungen für angemeldete Konten. Alle Daten bleiben auf dem eigenen WordPress-Server: Das Plugin lädt keine externen Schriften, Skripte oder Analyse-Dienste. Einzige Ausnahme, nur wenn du automatische Updates einschaltest: Dann meldet sich das Plugin höchstens einmal am Tag bei theme.michael-gahn.de an (Plugin, Version, Shopsystem, Domain, zufällige ID). Das kannst du unter Notification Center › Info und Updates abschalten.
 
 > **Status:** Erste Testversion. Bitte zuerst in einer Staging- oder Testumgebung installieren.
 
@@ -213,7 +213,7 @@ Beim Erstellen und Bearbeiten einer Meldung gibt es „Inhalt als Modal öffnen�
 
 ## 1.6.0 – Updates und Infos über theme.michael-gahn.de (21.11.2026)
 
-- Neue Seite **Notification Center › Info und Updates**. Dort stehen die Version, ob es ein Update gibt, die Liste „Weitere Plugins“ und der Schalter „Installation melden“.
+- Neue Seite **Notification Center › Info und Updates**. Dort stehen die Version, ob es ein Update gibt, die Liste „Weitere Plugins“ und der Schalter „Automatische Updates“.
 - Updates kommen jetzt von theme.michael-gahn.de. Vor der Installation prüft das Plugin Größe und Prüfsumme der ZIP-Datei. Automatische Updates bleiben aus, bis du sie selbst einschaltest.
 - Der alte Update-Weg über GitHub ist abgeschaltet. Ältere Versionen finden dieses Update trotzdem noch über GitHub.
 - Beim Löschen des Plugins meldet es sich bei theme.michael-gahn.de ab. Deine Meldungen und Einstellungen bleiben, außer du hast das vollständige Löschen eingeschaltet.
